@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const RECIPE = [
-  "Tomato Anchovy Garlic Bowl - one pack, seriously upgraded",
+  "Tomato Anchovy Garlic Bowl - one pack, upgraded",
   "Broth: 200ml passata, 2 anchovies, 1 tbsp red wine vinegar, 1/2 tsp sugar, 1/4 tsp chilli flakes.",
   "Protein: 1 egg. Veg: 1 tomato (150g), 2 garlic cloves, 50g spinach. Toppings: 15g parmesan, 10g toasted breadcrumbs, 1 tbsp basil, 1 tbsp olive oil.",
   "1. Soft-boil egg 6 min in 500ml water on medium; lift out, keep water.",
