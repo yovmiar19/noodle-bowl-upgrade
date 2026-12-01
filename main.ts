@@ -10,7 +10,7 @@ const RECIPE = [
   "Protein: 1 egg. Veg: 1 tomato (150g), 2 garlic cloves, 50g spinach. Toppings: 15g parmesan, 10g toasted breadcrumbs, 1 tbsp basil, 1 tbsp olive oil.",
   "1. Soft-boil egg 6 min in 500ml water on medium; lift out, keep water.",
   "2. Heat 1 tbsp oil on medium-high; fry garlic and anchovies 1 min until melted.",
-  "3. Add tomato, cook 2 min; add passata, 350ml egg water, simmer.",
+  "3. Add tomato, cook 2 min; add passata and 350ml egg water, then simmer.",
   "4. Add noodle block, seasoning; cook 3 min on medium.",
   "5. Stir in vinegar, sugar, chilli; spinach, 1 min to wilt.",
   "6. Serve; top with halved egg, parmesan, crumbs, basil, oil.",
