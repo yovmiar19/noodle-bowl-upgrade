@@ -5,17 +5,18 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const RECIPE = [
-  "Tomato Anchovy Garlic Bowl - one pack, upgraded",
-  "Broth: 200ml passata, 2 anchovies, 1 tbsp red wine vinegar, 1/2 tsp sugar, 1/4 tsp chilli flakes.",
-  "Protein: 1 egg. Veg: 1 tomato (150g), 2 garlic cloves, 50g spinach. Toppings: 15g parmesan, 10g toasted breadcrumbs, 1 tbsp basil, 1 tbsp olive oil.",
-  "1. Soft-boil egg 6 min in 500ml water on medium; lift out, keep water.",
-  "2. Heat 1 tbsp oil on medium-high; fry garlic and anchovies 1 min until melted.",
-  "3. Add tomato, cook 2 min; add passata and 350ml egg water, then simmer.",
-  "4. Add noodle block, seasoning; cook 3 min on medium.",
-  "5. Stir in vinegar, sugar, chilli; spinach, 1 min to wilt.",
-  "6. Serve; top with halved egg, parmesan, crumbs, basil, oil.",
-  "Variations: (1) Passata -> 150g canned crushed tomato + 50ml chicken stock. (2) Egg -> 120g white fish, poached 3 min in broth.",
-  "Tips: (1) Melt anchovies fully - deep savoury flavour, no fishiness. (2) Vinegar last: bright acid, firm noodles. (3) Crumbs at serving only: crisp, never soggy.",
+  "Tomato Anchovy Garlic Bowl",
+  "Noodles: 1 pack instant noodles (85g), half its sachet.",
+  "Broth: 200ml passata, 2 anchovy fillets, 1 tbsp red wine vinegar, 1/2 tsp sugar, 1/4 tsp chilli flakes.",
+  "Protein: 1 egg. Veg: 1 tomato (150g) chopped, 2 garlic sliced, 50g spinach. Toppings: 15g parmesan, 10g toasted breadcrumbs, 1 tbsp basil. Oil: 2 tbsp olive oil.",
+  "1. Heat 1 tbsp oil in a pot on medium; fry garlic, anchovies, chilli 1 min till melted.",
+  "2. Add tomato, cook 2 min; add passata and 400ml water, simmer 2 min.",
+  "3. Lower in egg (in shell); simmer 6 min, then cold water.",
+  "4. Add noodles, half the sachet; simmer 2 min.",
+  "5. Add spinach, wilt 1 min; off heat, stir in vinegar, sugar.",
+  "6. Peel, halve egg; top with egg, parmesan, crumbs, basil, 1 tbsp oil.",
+  "Variations: (1) Anchovies -> 1 tsp white miso. (2) Egg -> 120g white fish, poached 3 min.",
+  "Tips: (1) Melt anchovies fully: savoury, no fishiness. (2) Half a sachet: anchovy, parmesan add salt. (3) Crumbs at serving: crisp, never soggy.",
 ].join("\n");
 
 mkdirSync("/output", { recursive: true });
